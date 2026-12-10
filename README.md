@@ -83,7 +83,7 @@ Add `-Wall -Wextra` to see warnings. Experiments that use `math.h` need `-lm`.
 
 ## Author
 
-**Manas Yogesh Suryawanshi** | PRN / Roll No:4 47 | Division: SOC 10
+**Manas Yogesh Suryawanshi** | PRN / Roll No: 47 | Division: SOC 10
 GitHub: [@Manas02-git](https://github.com/your-username)
 
 > Submitted as part of the C Programming Lab coursework, A.Y. 2026–27.
